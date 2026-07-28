@@ -1,4 +1,4 @@
-i hate yall
+amdladladaldi hate yall
  aokda 
  
 ad a 
