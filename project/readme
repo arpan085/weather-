@@ -19,5 +19,5 @@ l_label.place(x=25,y=50,height=50,width=450)
 
 adada dadadada a da a   adadadad
 
-
+print("HELLO WORLD")print("HELLO WORLD")print("HELLO WORLD")print("HELLO WORLD")
 adadadad
